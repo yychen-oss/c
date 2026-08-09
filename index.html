@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>外星人隐藏等级测试</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="slideshow" aria-label="外星人隐藏等级测试" aria-live="off">
+      <div class="screen">
+        <img class="slide is-active" src="assets/svg/home-1.svg" alt="画面 1" draggable="false" />
+        <img class="slide" src="assets/svg/home-2.svg" alt="画面 2" draggable="false" />
+        <img class="slide" src="assets/svg/home-3.svg" alt="画面 3" draggable="false" />
+        <img class="slide" src="assets/svg/home-4.svg" alt="画面 4" draggable="false" />
+        <button class="start-button" type="button" aria-label="开始测试，进入答题页"><span class="start-button-art" aria-hidden="true"><img src="assets/svg/home-1.svg" alt="" /></span></button>
+        <img class="question-page" src="assets/svg/answer-1.svg" alt="答题页 1" draggable="false" aria-hidden="true" />
+        <img class="question-page" src="assets/svg/answer-2.svg" alt="答题页 2" draggable="false" aria-hidden="true" />
+        <img class="question-page" src="assets/svg/answer-3.svg" alt="答题页 3" draggable="false" aria-hidden="true" />
+        <img class="question-page" src="assets/svg/answer-4.svg" alt="答题页 4" draggable="false" aria-hidden="true" />
+        <img class="question-page" src="assets/svg/answer-5.svg" alt="答题页 5" draggable="false" aria-hidden="true" />
+        <div class="question-controls" hidden>
+          <button class="question-back" type="button" aria-label="返回上一题"></button>
+          <div class="question-nav" aria-label="选择题目">
+            <button type="button" aria-label="跳转到第 1 题"></button><button type="button" aria-label="跳转到第 2 题"></button><button type="button" aria-label="跳转到第 3 题"></button><button type="button" aria-label="跳转到第 4 题"></button><button type="button" aria-label="跳转到第 5 题"></button>
+          </div>
+          <div class="answer-options is-rows" aria-label="答案选项">
+            <button type="button" aria-label="选择 A"></button><button type="button" aria-label="选择 B"></button><button type="button" aria-label="选择 C"></button><button type="button" aria-label="选择 D"></button>
+          </div>
+          <button class="question-monster-button" type="button" aria-label="让小怪跳起来"></button>
+          <button class="question-next" type="button" aria-label="换个题目，进入下一题">
+            <svg class="question-next-art" viewBox="0 0 375 812" aria-hidden="true"><defs><clipPath id="question-button-clip"><path d="M205 647C218.807 647 230 658.193 230 672C230 678.814 227.272 684.99 222.851 689.5C227.272 694.01 230 700.186 230 707C230 720.807 218.807 732 205 732C198.186 732 192.01 729.272 187.5 724.851C182.99 729.272 176.814 732 170 732C156.193 732 145 720.807 145 707C145 700.186 147.727 694.009 152.148 689.5C147.727 684.991 145 678.814 145 672C145 658.193 156.193 647 170 647C176.814 647 182.991 649.727 187.5 654.148C192.009 649.727 198.186 647 205 647Z" /></clipPath></defs><image href="assets/svg/answer-1.svg" width="375" height="812" clip-path="url(#question-button-clip)" /></svg>
+          </button>
+        </div>
+        <div class="name-page-wrap" hidden>
+          <img class="name-page" src="assets/svg/name-page.svg" alt="输入名字" draggable="false" />
+          <button class="name-back" type="button" aria-label="返回第五题"></button>
+          <input class="name-input" maxlength="16" placeholder="输入你的名字" aria-label="输入名字" autocomplete="name" />
+          <button class="name-submit" type="button" aria-label="确认名字并查看结果"></button>
+          <button class="name-monster-hit is-small" type="button" aria-label="让蓝色小怪跳起来"></button>
+          <button class="name-monster-hit is-big" type="button" aria-label="让橙色小怪跳起来"></button>
+        </div>
+        <div class="result-scroll" hidden><div class="result-content"><img class="result-page" src="assets/svg/results/social.svg" alt="测试结果" draggable="false" /><div class="result-name">@外星访客</div><button class="result-monster-hit" type="button" aria-label="让结果小怪跳起来"></button><button class="restart-button" type="button" aria-label="重新测试"><span class="restart-art" aria-hidden="true"><img src="assets/svg/results/social.svg" alt="" /></span></button></div></div>
+      </div>
+    </main>
+    <script src="app.js" defer></script>
+  </body>
+</html>
